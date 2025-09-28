@@ -125,7 +125,7 @@ class DrawingApp:
             self.canvas.create_oval(coords[0], coords[1], coords[2], coords[3],
                                     width=self.line_width, outline=self.color)
 
-
+        print('1')
 root = tkinter.Tk()
 draw = DrawingApp(root)
 root.mainloop()
